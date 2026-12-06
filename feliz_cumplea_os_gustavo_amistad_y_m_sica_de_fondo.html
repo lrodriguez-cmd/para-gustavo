@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz cumpleaños, Gustavo</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Fraunces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Fraunces', 'Georgia', 'serif'],
+          },
+          colors: {
+            warm: {
+              50: '#FFFBF5',
+              100: '#FDF3E3',
+              200: '#FAE3C1',
+              500: '#EA7A24',
+              600: '#D46214',
+              700: '#AE4B0F',
+              900: '#43210B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #FFFBF5;
+      color: #29180D;
+      overflow-x: hidden;
+    }
+
+    .hero-glow {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(251, 191, 36, 0.2), transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(234, 122, 36, 0.16), transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(244, 114, 182, 0.1), transparent 50%);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col pb-28 sm:pb-24 selection:bg-warm-200 selection:text-warm-900">
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 backdrop-blur-md bg-warm-50/85 border-b border-warm-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#inicio" class="flex items-center gap-2.5 text-warm-900 font-display font-bold text-lg sm:text-xl tracking-tight shrink-0">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-warm-100 border border-warm-200 text-warm-600 shadow-sm">
+          🎂
+        </span>
+        <span>Gustavo</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-warm-900/80">
+        <a href="#inicio" class="hover:text-warm-600 transition-colors">Saludo</a>
+        <a href="#agradecimiento" class="hover:text-warm-600 transition-colors">Agradecimiento</a>
+        <a href="#galeria" class="hover:text-warm-600 transition-colors">Fotos</a>
+        <a href="#amistad" class="hover:text-warm-600 transition-colors">Amistad</a>
+      </nav>
+
+      <button id="header-music-btn" type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white hover:bg-warm-100 text-warm-900 border border-warm-200 shadow-sm transition active:scale-95">
+        <span id="header-music-icon">▶️</span>
+        <span id="header-music-label">Escuchar canción</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 1. Calm Birthday Greeting for Gustavo -->
+    <section id="inicio" class="relative hero-glow pt-12 pb-16 sm:pt-16 sm:pb-20 px-4 sm:px-6 lg:px-8 border-b border-warm-200/60">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-warm-100 border border-warm-200 text-warm-700 text-xs sm:text-sm font-semibold mb-6 shadow-sm">
+          <span>🎈</span>
+          <span>Para Gustavo en su día</span>
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold text-warm-900 tracking-tight leading-[1.1]">
+          Feliz cumpleaños,
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-warm-600 via-amber-500 to-rose-500 px-1">
+            Gustavo
+          </span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-xl text-warm-900/80 max-w-2xl mx-auto leading-relaxed">
+          Sé que no te gustan los cumpleaños y respeto mucho tu forma de ver este día. Aun así, quiero desearte un feliz cumpleaños con tranquilidad y afecto, y recordarte cuánto valoro tenerte como amigo.
+        </p>
+
+        <div class="mt-8 sm:mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+          <a href="#agradecimiento"
+             class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-warm-600 to-amber-500 hover:from-warm-700 hover:to-amber-600 text-white font-semibold text-sm sm:text-base shadow-lg shadow-warm-600/20 transition transform hover:-translate-y-0.5 active:translate-y-0">
+            <span>🤝</span>
+            <span>Leer agradecimiento</span>
+          </a>
+          <a href="#galeria"
+             class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-warm-100 text-warm-900 border border-warm-200 font-semibold text-sm sm:text-base shadow-sm transition transform hover:-translate-y-0.5 active:translate-y-0">
+            <span>📸</span>
+            <span>Ver fotos</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Sincere Gratitude Section -->
+    <section id="agradecimiento" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto">
+        <div class="bg-white rounded-3xl border border-warm-200/90 shadow-xl shadow-warm-900/5 p-6 sm:p-10 lg:p-14 relative overflow-hidden">
+          <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-amber-200/30 blur-2xl pointer-events-none"></div>
+          <div class="absolute -bottom-16 -left-16 w-48 h-48 rounded-full bg-warm-200/40 blur-2xl pointer-events-none"></div>
+
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            <div class="lg:col-span-5 space-y-4">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-warm-100 text-warm-700 text-xs font-bold uppercase tracking-wider">
+                Agradecimiento sincero
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold text-warm-900 leading-tight">
+                Gracias por motivarme cuando no quería seguir adelante
+              </h2>
+              <p class="text-warm-900/75 text-sm sm:text-base leading-relaxed">
+                Aunque no te gusten los cumpleaños, este espacio es para darte las gracias por tu apoyo en momentos difíciles.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 space-y-5 text-warm-900/85 text-base sm:text-lg leading-relaxed">
+              <p>
+                Gustavo, sé que no te gustan los cumpleaños, pero de todas formas te deseo un feliz cumpleaños con mucho cariño. Hoy quiero agradecerte de corazón porque cuando yo ya no quería seguir adelante, tú me motivaste y me ayudaste a no rendirme.
+              </p>
+              <p>
+                En los días en que sentía que no tenía fuerzas para continuar, contar contigo y escuchar tus palabras marcó una diferencia real. Tenerte como amigo es algo que agradezco todos los días.
+              </p>
+
+              <div class="pt-4 border-t border-warm-200/70">
+                <p class="text-xs uppercase tracking-wider text-warm-900/50 font-semibold">Con sincero agradecimiento,</p>
+                <p class="font-display font-bold text-xl text-warm-900 mt-0.5">
+                  Tu amigo
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Photo Gallery from ./imganes/ (Pure photos only, Slideshow + Grid) -->
+    <section id="galeria" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-warm-100/55 border-y border-warm-200/70">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-white border border-warm-200 text-warm-700 text-xs font-bold uppercase tracking-wider mb-3">
+              imganes
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-warm-900">
+              Galería de fotos
+            </h2>
+          </div>
+
+          <div class="inline-flex rounded-xl bg-white p-1 border border-warm-200 shadow-sm self-start md:self-auto" role="group" aria-label="Cambiar vista de fotos">
+            <button id="view-slideshow-btn" type="button"
+                    class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-warm-900 text-warm-50 transition">
+              Carrusel
+            </button>
+            <button id="view-grid-btn" type="button"
+                    class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-warm-900/75 hover:text-warm-900 transition">
+              Cuadrícula
+            </button>
+          </div>
+        </div>
+
+        <!-- Clean notice when no files in ./imganes/ exist -->
+        <div id="empty-gallery-notice" class="hidden bg-white rounded-3xl border border-warm-200 p-10 text-center shadow-sm">
+          <p class="text-warm-900/75 text-sm sm:text-base">
+            No se encontraron fotografías disponibles en la carpeta <code class="px-1.5 py-0.5 rounded bg-warm-100 text-warm-900">./imganes/</code>.
+          </p>
+        </div>
+
+        <!-- Slideshow View -->
+        <div id="slideshow-container" class="bg-white rounded-3xl border border-warm-200 shadow-xl shadow-warm-900/5 overflow-hidden p-4 sm:p-6 space-y-4">
+          <div id="slide-stage" class="relative bg-warm-900 rounded-2xl h-[300px] sm:h-[420px] lg:h-[480px] flex items-center justify-center overflow-hidden select-none">
+            <img id="slide-image" src="" alt="" class="w-full h-full object-cover" />
+
+            <button id="prev-slide-btn" type="button" aria-label="Foto anterior"
+                    class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white/90 hover:bg-white text-warm-900 shadow-lg flex items-center justify-center font-bold transition active:scale-95">
+              ‹
+            </button>
+            <button id="next-slide-btn" type="button" aria-label="Siguiente foto"
+                    class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white/90 hover:bg-white text-warm-900 shadow-lg flex items-center justify-center font-bold transition active:scale-95">
+              ›
+            </button>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+            <div id="thumbnail-strip" class="flex items-center gap-2 overflow-x-auto pb-1 flex-1"></div>
+            <button id="autoplay-btn" type="button"
+                    class="self-end sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-warm-100 hover:bg-warm-200 text-warm-900 text-xs font-semibold shrink-0 transition">
+              <span id="autoplay-icon">▶️</span>
+              <span id="autoplay-label">Reproducir</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid View -->
+        <div id="grid-container" class="hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 4. Friendship Appreciation Cards (Calm, no exclamation marks) -->
+    <section id="amistad" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-warm-100 text-warm-700 text-xs font-bold uppercase tracking-wider mb-3">
+            Amistad que acompaña
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-warm-900">
+            Lo que valoro de tenerte como amigo, Gustavo
+          </h2>
+          <p class="mt-3 text-warm-900/75 text-sm sm:text-base">
+            Aunque no te gusten los cumpleaños, siempre es buen momento para agradecer tu presencia.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="bg-white rounded-3xl border border-warm-200/90 p-6 shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-warm-100 border border-warm-200/80 flex items-center justify-center text-2xl mb-4">
+              🌱
+            </div>
+            <h3 class="font-display text-xl font-bold text-warm-900 mb-2">
+              Motivación en momentos difíciles
+            </h3>
+            <p class="text-sm sm:text-base text-warm-900/75 leading-relaxed">
+              Cuando yo ya no quería seguir adelante, tu motivación me ayudó a dar un paso más y no detenerme.
+            </p>
+          </article>
+
+          <article class="bg-white rounded-3xl border border-warm-200/90 p-6 shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-warm-100 border border-warm-200/80 flex items-center justify-center text-2xl mb-4">
+              🤝
+            </div>
+            <h3 class="font-display text-xl font-bold text-warm-900 mb-2">
+              Lealtad tranquila
+            </h3>
+            <p class="text-sm sm:text-base text-warm-900/75 leading-relaxed">
+              Aprecio tu forma sincera y constante de estar presente sin necesidad de grandes adornos.
+            </p>
+          </article>
+
+          <article class="bg-white rounded-3xl border border-warm-200/90 p-6 shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-warm-100 border border-warm-200/80 flex items-center justify-center text-2xl mb-4">
+              🕊️
+            </div>
+            <h3 class="font-display text-xl font-bold text-warm-900 mb-2">
+              Feliz cumpleaños a tu manera
+            </h3>
+            <p class="text-sm sm:text-base text-warm-900/75 leading-relaxed">
+              Sé que no te gustan los cumpleaños, y aun así te deseo un feliz cumpleaños lleno de calma y bienestar.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-warm-900 text-warm-100 py-8 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-warm-100/75">
+      <p>Feliz cumpleaños, Gustavo. Gracias por motivarme cuando más lo necesitaba y por tu amistad.</p>
+      <p class="text-warm-100/60">Música de fondo · YouTube (NOqhLXNVL2Y)</p>
+    </div>
+  </footer>
+
+  <!-- Discreet Bottom-Left Background Audio Player (YouTube IFrame API only, no video frame in gallery) -->
+  <aside id="bottom-left-music-player" aria-label="Reproductor de música de fondo"
+         class="fixed bottom-4 left-4 z-40 w-[calc(100vw-2rem)] max-w-sm bg-white/95 backdrop-blur-md border border-warm-200 rounded-2xl shadow-xl shadow-warm-900/10 p-3.5 text-warm-900">
+    <!-- Hidden container required by YouTube IFrame API for audio playback -->
+    <div id="yt-audio-player" class="hidden" aria-hidden="true"></div>
+
+    <div class="flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-warm-100 text-warm-700 text-sm shrink-0">
+          🎵
+        </span>
+        <div class="min-w-0">
+          <p class="text-xs font-bold text-warm-900 truncate">Música de fondo</p>
+          <p id="audio-player-status" class="text-[11px] text-warm-900/70 truncate">
+            Haz clic en reproducir para iniciar el audio.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="audio-play-pause-btn" type="button" aria-label="Reproducir o pausar canción"
+                class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-warm-600 hover:bg-warm-700 text-white text-xs font-semibold transition active:scale-95">
+          <span id="audio-play-icon">▶️</span>
+          <span id="audio-play-text">Reproducir</span>
+        </button>
+
+        <button id="audio-mute-btn" type="button" aria-label="Silenciar o activar sonido"
+                class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-warm-100 hover:bg-warm-200 text-warm-900 text-xs font-semibold transition active:scale-95">
+          <span id="audio-mute-icon">🔊</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mt-2.5 flex items-center gap-2.5">
+      <label for="audio-volume-range" class="text-[11px] font-semibold text-warm-900/70 shrink-0">
+        Volumen
+      </label>
+      <input id="audio-volume-range" type="range" min="0" max="100" value="70"
+             class="flex-1 accent-warm-600 cursor-pointer h-1.5 bg-warm-200 rounded-lg" />
+      <span id="audio-volume-label" class="text-[11px] font-semibold text-warm-900/75 w-8 text-right">70%</span>
+    </div>
+  </aside>
+
+  <script>
+    /**
+     * =========================================================================
+     * 1. Photo Gallery from ./imganes/
+     * Reads only the filenames listed below inside ./imganes/.
+     * Displays clean photos only (no titles, captions, badges, or text).
+     * Hides any image that does not exist when loading.
+     * =========================================================================
+     */
+    const IMGANES_FILES = [
+      'foto1.jpg',
+      'foto2.jpg',
+      'foto3.jpg',
+      'foto4.jpg',
+      'foto5.jpg',
+      'foto6.jpg'
+    ];
+
+    const galleryState = {
+      photos: [],
+      currentSlide: 0,
+      viewMode: 'slideshow',
+      autoplayTimer: null
+    };
+
+    const galleryUI = {
+      emptyNotice: document.getElementById('empty-gallery-notice'),
+      slideshowContainer: document.getElementById('slideshow-container'),
+      gridContainer: document.getElementById('grid-container'),
+      slideStage: document.getElementById('slide-stage'),
+      slideImage: document.getElementById('slide-image'),
+      prevSlideBtn: document.getElementById('prev-slide-btn'),
+      nextSlideBtn: document.getElementById('next-slide-btn'),
+      thumbnailStrip: document.getElementById('thumbnail-strip'),
+      autoplayBtn: document.getElementById('autoplay-btn'),
+      autoplayIcon: document.getElementById('autoplay-icon'),
+      autoplayLabel: document.getElementById('autoplay-label'),
+      viewSlideshowBtn: document.getElementById('view-slideshow-btn'),
+      viewGridBtn: document.getElementById('view-grid-btn')
+    };
+
+    function checkExistingPhoto(filename) {
+      return new Promise((resolve) => {
+        if (!filename || typeof filename !== 'string') {
+          resolve(null);
+          return;
+        }
+        const cleanedName = filename.trim().replace(/^(\.\/)?imganes\//i, '');
+        if (!cleanedName) {
+          resolve(null);
+          return;
+        }
+        const src = `./imganes/${cleanedName}`;
+        const probe = new Image();
+        probe.onload = () => resolve(src);
+        probe.onerror = () => resolve(null);
+        probe.src = src;
+      });
+    }
+
+    async function initFolderGallery() {
+      const checked = await Promise.all(IMGANES_FILES.map(checkExistingPhoto));
+      galleryState.photos = checked.filter(Boolean);
+      galleryState.currentSlide = 0;
+      renderGallery();
+    }
+
+    function renderGallery() {
+      const count = galleryState.photos.length;
+
+      if (count === 0) {
+        if (galleryState.autoplayTimer) {
+          clearInterval(galleryState.autoplayTimer);
+          galleryState.autoplayTimer = null;
+        }
+        galleryUI.emptyNotice.classList.remove('hidden');
+        galleryUI.slideshowContainer.classList.add('hidden');
+        galleryUI.gridContainer.classList.add('hidden');
+        galleryUI.gridContainer.classList.remove('grid');
+        return;
+      }
+
+      galleryUI.emptyNotice.classList.add('hidden');
+      renderSlideshow();
+      renderGrid();
+      updateViewMode();
+    }
+
+    function renderSlideshow() {
+      const activeSrc = galleryState.photos[galleryState.currentSlide];
+      if (!activeSrc) return;
+
+      galleryUI.slideImage.src = activeSrc;
+      galleryUI.slideImage.alt = '';
+
+      galleryUI.thumbnailStrip.innerHTML = '';
+      galleryState.photos.forEach((src, index) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.ariaLabel = `Imagen ${index + 1}`;
+        btn.className = `w-14 h-14 rounded-xl overflow-hidden shrink-0 border-2 transition ${
+          index === galleryState.currentSlide
+            ? 'border-warm-600 ring-2 ring-warm-500/30 scale-105'
+            : 'border-warm-200 opacity-75 hover:opacity-100'
+        }`;
+
+        const thumb = document.createElement('img');
+        thumb.src = src;
+        thumb.alt = '';
+        thumb.className = 'w-full h-full object-cover';
+        btn.appendChild(thumb);
+
+        btn.addEventListener('click', () => {
+          galleryState.currentSlide = index;
+          renderSlideshow();
+        });
+
+        galleryUI.thumbnailStrip.appendChild(btn);
+      });
+    }
+
+    function renderGrid() {
+      galleryUI.gridContainer.innerHTML = '';
+      galleryState.photos.forEach((src, index) => {
+        const item = document.createElement('div');
+        item.className = 'h-64 sm:h-72 bg-warm-900 rounded-3xl border border-warm-200/90 shadow-md shadow-warm-900/5 overflow-hidden cursor-pointer transition hover:-translate-y-1 hover:shadow-lg';
+
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = '';
+        img.className = 'w-full h-full object-cover';
+        item.appendChild(img);
+
+        item.addEventListener('click', () => {
+          galleryState.currentSlide = index;
+          galleryState.viewMode = 'slideshow';
+          renderGallery();
+          galleryUI.slideshowContainer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        galleryUI.gridContainer.appendChild(item);
+      });
+    }
+
+    function updateViewMode() {
+      const isSlide = galleryState.viewMode === 'slideshow';
+      galleryUI.slideshowContainer.classList.toggle('hidden', !isSlide);
+      galleryUI.gridContainer.classList.toggle('hidden', isSlide);
+      galleryUI.gridContainer.classList.toggle('grid', !isSlide);
+
+      if (isSlide) {
+        galleryUI.viewSlideshowBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-warm-900 text-warm-50 transition';
+        galleryUI.viewGridBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-warm-900/75 hover:text-warm-900 transition';
+      } else {
+        galleryUI.viewGridBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-warm-900 text-warm-50 transition';
+        galleryUI.viewSlideshowBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-warm-900/75 hover:text-warm-900 transition';
+      }
+    }
+
+    function goNextPhoto() {
+      const total = galleryState.photos.length;
+      if (total === 0) return;
+      galleryState.currentSlide = (galleryState.currentSlide + 1) % total;
+      renderSlideshow();
+    }
+
+    function goPrevPhoto() {
+      const total = galleryState.photos.length;
+      if (total === 0) return;
+      galleryState.currentSlide = (galleryState.currentSlide - 1 + total) % total;
+      renderSlideshow();
+    }
+
+    galleryUI.nextSlideBtn.addEventListener('click', goNextPhoto);
+    galleryUI.prevSlideBtn.addEventListener('click', goPrevPhoto);
+
+    let touchStartX = 0;
+    galleryUI.slideStage.addEventListener('touchstart', (e) => {
+      if (e.changedTouches && e.changedTouches.length > 0) {
+        touchStartX = e.changedTouches[0].screenX;
+      }
+    }, { passive: true });
+
+    galleryUI.slideStage.addEventListener('touchend', (e) => {
+      if (e.changedTouches && e.changedTouches.length > 0) {
+        const diffX = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(diffX) > 45) {
+          if (diffX < 0) goNextPhoto();
+          else goPrevPhoto();
+        }
+      }
+    }, { passive: true });
+
+    galleryUI.autoplayBtn.addEventListener('click', () => {
+      if (galleryState.autoplayTimer) {
+        clearInterval(galleryState.autoplayTimer);
+        galleryState.autoplayTimer = null;
+        galleryUI.autoplayIcon.textContent = '▶️';
+        galleryUI.autoplayLabel.textContent = 'Reproducir';
+      } else {
+        galleryState.autoplayTimer = setInterval(goNextPhoto, 3800);
+        galleryUI.autoplayIcon.textContent = '⏸️';
+        galleryUI.autoplayLabel.textContent = 'Pausar';
+      }
+    });
+
+    galleryUI.viewSlideshowBtn.addEventListener('click', () => {
+      galleryState.viewMode = 'slideshow';
+      updateViewMode();
+    });
+
+    galleryUI.viewGridBtn.addEventListener('click', () => {
+      galleryState.viewMode = 'grid';
+      updateViewMode();
+    });
+
+    initFolderGallery();
+
+    /**
+     * =========================================================================
+     * 2. Discreet Bottom-Left Background Music Player (YouTube IFrame API)
+     * Plays audio for YouTube video ID NOqhLXNVL2Y with play/pause, mute/unmute,
+     * and volume controls.
+     * =========================================================================
+     */
+    const BACKGROUND_AUDIO_ID = 'NOqhLXNVL2Y';
+
+    const audioState = {
+      player: null,
+      isReady: false,
+      isPlaying: false,
+      isMuted: false,
+      volume: 70,
+      userRequestedPlay: false
+    };
+
+    const audioUI = {
+      status: document.getElementById('audio-player-status'),
+      playPauseBtn: document.getElementById('audio-play-pause-btn'),
+      playIcon: document.getElementById('audio-play-icon'),
+      playText: document.getElementById('audio-play-text'),
+      headerBtn: document.getElementById('header-music-btn'),
+      headerIcon: document.getElementById('header-music-icon'),
+      headerLabel: document.getElementById('header-music-label'),
+      muteBtn: document.getElementById('audio-mute-btn'),
+      muteIcon: document.getElementById('audio-mute-icon'),
+      volumeRange: document.getElementById('audio-volume-range'),
+      volumeLabel: document.getElementById('audio-volume-label')
+    };
+
+    function refreshAudioUI(customMessage = '') {
+      audioUI.playIcon.textContent = audioState.isPlaying ? '⏸️' : '▶️';
+      const actionLabel = audioState.isPlaying ? 'Pausar' : 'Reproducir';
+      audioUI.playText.textContent = actionLabel;
+      audioUI.headerIcon.textContent = audioState.isPlaying ? '⏸️' : '▶️';
+      audioUI.headerLabel.textContent = audioState.isPlaying ? 'Pausar canción' : 'Escuchar canción';
+
+      const effectivelyMuted = audioState.isMuted || audioState.volume === 0;
+      audioUI.muteIcon.textContent = effectivelyMuted ? '🔇' : '🔊';
+      audioUI.volumeLabel.textContent = `${audioState.volume}%`;
+
+      if (customMessage) {
+        audioUI.status.textContent = customMessage;
+      } else if (audioState.isPlaying) {
+        audioUI.status.textContent = effectivelyMuted
+          ? 'Reproduciendo en silencio.'
+          : 'Reproduciendo canción de fondo.';
+      } else {
+        audioUI.status.textContent = 'Haz clic en reproducir para iniciar el audio.';
+      }
+    }
+
+    function createYouTubeAudioPlayer() {
+      if (!window.YT || !window.YT.Player || audioState.player) return;
+
+      const playerVars = {
+        autoplay: 0,
+        controls: 0,
+        disablekb: 1,
+        fs: 0,
+        iv_load_policy: 3,
+        modestbranding: 1,
+        playsinline: 1,
+        rel: 0
+      };
+
+      if (window.location.origin && window.location.origin !== 'null' && window.location.protocol.startsWith('http')) {
+        playerVars.origin = window.location.origin;
+      }
+
+      try {
+        audioState.player = new window.YT.Player('yt-audio-player', {
+          height: '1',
+          width: '1',
+          videoId: BACKGROUND_AUDIO_ID,
+          playerVars,
+          events: {
+            onReady: (event) => {
+              audioState.isReady = true;
+              event.target.setVolume(audioState.volume);
+              if (audioState.isMuted || audioState.volume === 0) {
+                event.target.mute();
+              } else {
+                event.target.unMute();
+              }
+
+              if (audioState.userRequestedPlay) {
+                audioState.userRequestedPlay = false;
+                playBackgroundAudio();
+              } else {
+                refreshAudioUI('Haz clic en reproducir para iniciar el audio.');
+              }
+            },
+            onStateChange: (event) => {
+              const state = window.YT.PlayerState;
+              if (event.data === state.PLAYING) {
+                audioState.isPlaying = true;
+                refreshAudioUI('Reproduciendo canción de fondo.');
+              } else if (event.data === state.PAUSED) {
+                audioState.isPlaying = false;
+                refreshAudioUI('Canción en pausa.');
+              } else if (event.data === state.ENDED) {
+                audioState.isPlaying = false;
+                refreshAudioUI('La canción terminó. Haz clic para reproducir de nuevo.');
+              } else if (event.data === state.BUFFERING) {
+                refreshAudioUI('Cargando audio...');
+              }
+            },
+            onError: () => {
+              audioState.isPlaying = false;
+              refreshAudioUI('No se pudo iniciar el audio. Haz clic para intentar de nuevo.');
+            }
+          }
+        });
+      } catch (err) {
+        refreshAudioUI('Haz clic en reproducir para iniciar el audio.');
+      }
+    }
+
+    function playBackgroundAudio() {
+      audioState.userRequestedPlay = true;
+
+      if (!audioState.isReady || !audioState.player) {
+        refreshAudioUI('Preparando el audio, haz clic de nuevo si es necesario.');
+        createYouTubeAudioPlayer();
+        return;
+      }
+
+      try {
+        if (!audioState.isMuted && audioState.volume > 0) {
+          audioState.player.unMute();
+          audioState.player.setVolume(audioState.volume);
+        } else {
+          audioState.player.mute();
+        }
+        audioState.player.playVideo();
+
+        setTimeout(() => {
+          try {
+            const currentPlayerState = audioState.player.getPlayerState();
+            if (currentPlayerState !== window.YT.PlayerState.PLAYING) {
+              refreshAudioUI('El navegador pide un clic para iniciar el audio.');
+            }
+          } catch (e) {
+            // Ignore state check error
+          }
+        }, 500);
+      } catch (err) {
+        refreshAudioUI('Haz clic para iniciar el audio en tu navegador.');
+      }
+    }
+
+    function pauseBackgroundAudio() {
+      audioState.userRequestedPlay = false;
+      audioState.isPlaying = false;
+      refreshAudioUI('Canción en pausa.');
+
+      if (audioState.isReady && audioState.player) {
+        try {
+          audioState.player.pauseVideo();
+        } catch (err) {
+          // Ignore pause error
+        }
+      }
+    }
+
+    function toggleBackgroundAudio() {
+      if (audioState.isPlaying) {
+        pauseBackgroundAudio();
+      } else {
+        playBackgroundAudio();
+      }
+    }
+
+    audioUI.playPauseBtn.addEventListener('click', toggleBackgroundAudio);
+    audioUI.headerBtn.addEventListener('click', toggleBackgroundAudio);
+
+    audioUI.muteBtn.addEventListener('click', () => {
+      audioState.isMuted = !audioState.isMuted;
+      if (audioState.isReady && audioState.player) {
+        try {
+          if (audioState.isMuted || audioState.volume === 0) {
+            audioState.player.mute();
+          } else {
+            audioState.player.unMute();
+            audioState.player.setVolume(audioState.volume);
+          }
+        } catch (err) {
+          // Ignore mute error
+        }
+      }
+      refreshAudioUI();
+    });
+
+    audioUI.volumeRange.addEventListener('input', (e) => {
+      const value = Number(e.target.value);
+      audioState.volume = Number.isNaN(value) ? 70 : value;
+      if (audioState.volume > 0 && audioState.isMuted) {
+        audioState.isMuted = false;
+      }
+
+      if (audioState.isReady && audioState.player) {
+        try {
+          if (audioState.volume === 0 || audioState.isMuted) {
+            audioState.player.mute();
+          } else {
+            audioState.player.unMute();
+            audioState.player.setVolume(audioState.volume);
+          }
+        } catch (err) {
+          // Ignore volume error
+        }
+      }
+      refreshAudioUI();
+    });
+
+    window.onYouTubeIframeAPIReady = function () {
+      createYouTubeAudioPlayer();
+    };
+
+    (function loadYouTubeIFrameAPI() {
+      if (window.YT && window.YT.Player) {
+        createYouTubeAudioPlayer();
+        return;
+      }
+      if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
+        const script = document.createElement('script');
+        script.src = 'https://www.youtube.com/iframe_api';
+        script.async = true;
+        document.head.appendChild(script);
+      }
+    })();
+
+    refreshAudioUI();
+  </script>
+</body>
+</html>
